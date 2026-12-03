@@ -35,7 +35,7 @@ Apple Silicon Mac의 macOS 27.2.1에서 동작을 확인했습니다.
 
 # Honey Mango · English
 
-Honey Mango is a macOS mouse cursor app that gently moves the pointer and helps keep your display awake when you step away. You can quit the app or hide its menu bar icon. Everything runs locally, and the app does not store or transmit input activity.
+Honey Mango is a Mac app that moves the mouse pointer to help keep your screen awake when you step away. You can quit the app or hide its menu bar icon. All processing takes place locally, and the app does not store or transmit input activity.
 
 Honey Mango was created for environments that judge presence or work status based solely on mouse movement, so users can make their own choices about their work environment.
 
@@ -45,7 +45,7 @@ Honey Mango was created for environments that judge presence or work status base
 2. Move `Honey Mango.app` to **Applications**, then open it.
 3. In System Settings, open **Privacy & Security → Accessibility** and allow Honey Mango.
 
-Honey Mango targets macOS 13 or later and includes native builds for Apple Silicon and Intel. It has been tested on an Apple Silicon Mac running macOS 27.2.1. Testing on macOS 13 and on Intel Macs is still pending.
+Honey Mango targets macOS 13 or later and includes native builds for Apple Silicon and Intel. It has been tested on an Apple Silicon Mac running macOS 27.2.1.
 
 ## License
 
