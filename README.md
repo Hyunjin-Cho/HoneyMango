@@ -10,7 +10,7 @@
 
 # Honey Mango
 
-Honey Mango는 잠시 자리를 비울 때 사용자의 컴퓨터 화면이 꺼지지 않도록 돕는 앱입니다. 입력이 없는 동안 마우스 커서가 움직이고 화면을 켜 둡니다. 메뉴바 아이콘을 통해 앱을 종료하거나 숨길 수 있습니다. 모든 처리는 Mac에서 이루어지며, 입력 기록은 저장하거나 전송하지 않습니다.
+Honey Mango는 잠시 자리를 비울 때 마우스 커서를 움직여 화면이 꺼지지 않도록 돕는 Mac용 앱입니다. 메뉴바 아이콘을 통해 앱을 종료하거나 숨길 수 있습니다. 모든 처리는 Mac에서 이루어지며, 입력 기록은 저장하거나 전송하지 않습니다.
 
 Honey Mango는 마우스 움직임만으로 자리비움이나 업무 상태를 판단하는 환경에서, 사용자가 자신의 업무 환경을 직접 선택할 수 있도록 만들었습니다.
 
@@ -34,7 +34,7 @@ macOS 13 이상을 대상으로 하며, Apple Silicon과 Intel용 실행 파일�
 
 # Honey Mango · English
 
-Honey Mango is a macOS menu bar app that helps keep your display awake when you step away. While your Mac is idle, it nudges the pointer slightly and keeps the display awake. When you are done, quit the app from the menu bar. You can quit the app or hide its menu bar icon. Everything runs locally, and the app does not store or transmit input activity.
+Honey Mango is a macOS mouse cursor app that gently moves the pointer and helps keep your display awake when you step away. You can quit the app or hide its menu bar icon. Everything runs locally, and the app does not store or transmit input activity.
 
 Honey Mango was created for environments that judge presence or work status based solely on mouse movement, so users can make their own choices about their work environment.
 
