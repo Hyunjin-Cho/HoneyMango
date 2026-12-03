@@ -20,7 +20,8 @@ Honey Mango는 마우스 움직임만으로 자리비움이나 업무 상태를 
 2. `Honey Mango.app`을 **응용 프로그램** 폴더로 옮긴 뒤 실행합니다.
 3. 시스템 설정의 **개인정보 보호 및 보안 → 손쉬운 사용**에서 Honey Mango를 허용합니다.
 
-macOS 13 이상을 대상으로 하며, Apple Silicon과 Intel용 실행 파일이 모두 포함되어 있습니다. Apple Silicon Mac의 macOS 27.2.1에서 동작을 확인했습니다. 
+macOS 13 이상을 대상으로 하며, Apple Silicon과 Intel용 실행 파일이 모두 포함되어 있습니다. 
+Apple Silicon Mac의 macOS 27.2.1에서 동작을 확인했습니다. 
 
 ## 이용약관
 
