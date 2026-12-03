@@ -10,7 +10,9 @@
 
 # Honey Mango
 
-Honey Mango는 잠시 자리를 비울 때 사용자의 컴퓨터 화면이 꺼지지 않도록 돕는 앱입니다. 입력이 없는 동안 마우스커서가 움직이고 화면을 켜 둡니다. 메뉴바 아이콘을 통해 앱을 종료하거나 숨길 수 있습니다. 모든 처리는 Mac에서 이루어지며, 입력 기록은 저장하거나 전송하지 않습니다.
+Honey Mango는 잠시 자리를 비울 때 사용자의 컴퓨터 화면이 꺼지지 않도록 돕는 앱입니다. 입력이 없는 동안 마우스 커서가 움직이고 화면을 켜 둡니다. 메뉴바 아이콘을 통해 앱을 종료하거나 숨길 수 있습니다. 모든 처리는 Mac에서 이루어지며, 입력 기록은 저장하거나 전송하지 않습니다.
+
+Honey Mango는 마우스 움직임만으로 자리비움이나 업무 상태를 판단하는 환경에서, 사용자가 자신의 업무 환경을 직접 선택할 수 있도록 만들었습니다.
 
 ## 다운로드 및 설치
 
@@ -22,7 +24,9 @@ macOS 13 이상을 대상으로 하며, Apple Silicon과 Intel용 실행 파일�
 
 ## 이용약관
 
-개인 사용자는 무료로 이용할 수 있습니다. 기업이나 조직이 공식 도입하거나 구성원에게 배포하려면 별도의 유료 라이선스 계약이 필요합니다. [Honey Mango 이용약관](LICENSE.md)
+개인이 직접 선택하여 사용하는 경우 직장에서의 사용을 포함해 무료입니다. 기업이나 조직이 Honey Mango를 공식적으로 도입하거나, 구성원에게 설치를 지시하거나, 관리 기기에 배포하려면 별도의 유료 라이선스 계약이 필요합니다.
+
+사용자는 자신의 기기와 사용 환경, 소속 조직의 정책을 확인하고 사용 여부를 결정합니다. 사용에 따른 책임의 범위는 관련 법령에 따라 정해집니다. 특정 서비스의 활동 상태나 자리비움 판정 결과는 서비스와 환경에 따라 달라질 수 있습니다. [Honey Mango 이용약관](LICENSE.md)
 
 ---
 
@@ -30,7 +34,9 @@ macOS 13 이상을 대상으로 하며, Apple Silicon과 Intel용 실행 파일�
 
 # Honey Mango · English
 
-Honey Mango is a macOS menu bar app that helps keep your display awake when you step away. While your Mac is idle, it nudges the pointer slightly and keeps the display awake. When you are done, quit the app from the menu bar. Everything runs locally, and the app does not store or transmit input activity.
+Honey Mango is a macOS menu bar app that helps keep your display awake when you step away. While your Mac is idle, it nudges the pointer slightly and keeps the display awake. When you are done, quit the app from the menu bar. You can quit the app or hide its menu bar icon. Everything runs locally, and the app does not store or transmit input activity.
+
+Honey Mango was created for environments that judge presence or work status based solely on mouse movement, so users can make their own choices about their work environment.
 
 ## Download and install
 
@@ -42,4 +48,6 @@ Honey Mango targets macOS 13 or later and includes native builds for Apple Silic
 
 ## License
 
-Honey Mango is free for individual users. Companies and organizations need a separate paid license to formally adopt or deploy it. [Honey Mango Terms of Use (Korean)](LICENSE.md)
+Honey Mango is free when an individual chooses to use it, including at work. A separate paid license is required if a company or organization formally adopts Honey Mango, instructs its members to install it, or deploys it to managed devices.
+
+Users decide whether to use Honey Mango after considering their device, working environment, and organization's policies. Responsibility arising from use is governed by applicable law. Activity or away-status results may vary across services and environments. [Honey Mango Terms of Use (Korean)](LICENSE.md)
