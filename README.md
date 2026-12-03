@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/app-icon.svg" width="128" alt="Honey Mango app icon">
+  <img src="assets/app-icon-512.png" width="128" alt="Honey Mango app icon">
 </p>
 
 <p align="center">
