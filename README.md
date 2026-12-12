@@ -1,3 +1,4 @@
+<!-- 2026-12-12 · Honey Mango 1.1 -->
 <p align="center">
   <img src="assets/app-icon-512.png" width="128" alt="Honey Mango app icon">
 </p>
@@ -14,6 +15,10 @@ Honey Mango는 잠시 자리를 비울 때 마우스 커서를 움직여 화면�
 
 Honey Mango는 마우스 움직임만으로 자리비움이나 업무 상태를 판단하는 환경에서, 사용자가 자신의 업무 환경을 직접 선택할 수 있도록 만들었습니다.
 
+## 1.1 변경 사항
+
+마우스를 옮기기 직전에 버튼과 커서 위치를 다시 확인합니다. 그사이 드래그를 시작했거나 화면 배치가 바뀌면 이번 이동을 건너뜁니다. 손쉬운 사용 권한을 끄면 커서 이동을 멈추고, 화면 유지 요청을 해제하지 못한 경우 같은 요청의 해제를 다시 시도합니다.
+
 ## 다운로드 및 설치
 
 1. [최신 릴리즈](https://github.com/Hyunjin-Cho/HoneyMango/releases/latest)에서 macOS용 ZIP 파일을 내려받아 압축을 풉니다.
@@ -21,7 +26,7 @@ Honey Mango는 마우스 움직임만으로 자리비움이나 업무 상태를 
 3. 시스템 설정의 **개인정보 보호 및 보안 → 손쉬운 사용**에서 Honey Mango를 허용합니다.
 
 macOS 13 이상을 대상으로 하며, Apple Silicon과 Intel용 실행 파일이 모두 포함되어 있습니다. 
-Apple Silicon Mac의 macOS 27.2.1에서 동작을 확인했습니다. 
+1.0은 macOS 27.2.1을 사용하는 Apple Silicon Mac에서 동작을 확인했습니다.
 
 ## 이용약관
 
@@ -39,13 +44,17 @@ Honey Mango is a Mac app that moves the mouse pointer to help keep your screen a
 
 Honey Mango was created for environments that judge presence or work status based solely on mouse movement, so users can make their own choices about their work environment.
 
+## Changes in 1.1
+
+Honey Mango checks the mouse buttons and pointer position again just before moving the pointer. It skips the move if you start dragging or the display layout changes. Turning off Accessibility stops pointer movement. If macOS reports an error releasing the request to keep the display awake, Honey Mango retries.
+
 ## Download and install
 
 1. Download the macOS ZIP from the [latest release](https://github.com/Hyunjin-Cho/HoneyMango/releases/latest) and unzip it.
 2. Move `Honey Mango.app` to **Applications**, then open it.
 3. In System Settings, open **Privacy & Security → Accessibility** and allow Honey Mango.
 
-Honey Mango targets macOS 13 or later and includes native builds for Apple Silicon and Intel. It has been tested on an Apple Silicon Mac running macOS 27.2.1.
+Honey Mango targets macOS 13 or later and includes native builds for Apple Silicon and Intel. Version 1.0 was tested on an Apple Silicon Mac running macOS 27.2.1.
 
 ## License
 
